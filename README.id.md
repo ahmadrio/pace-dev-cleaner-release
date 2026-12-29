@@ -12,7 +12,8 @@ PACE Dev Cleaner mengosongkan ruang disk di Mac milik developer: cache package m
 
 - **Ringkasan:** seberapa penuh disk Anda, satu tombol untuk memindai yang cepat, dan ruang yang sudah pernah dibebaskan.
 - **Cache:** npm, Yarn, pnpm, Bun, Composer, pip, Go, Homebrew, CocoaPods, Gradle, Maven, Flutter, NuGet, Xcode, Simulator iOS, cache aplikasi, log, dan Trash.
-- **Docker dan OrbStack:** pilih container, image, volume, dan build cache yang mau dihapus, atau bersihkan semua yang tidak dipakai sekaligus.
+- **Docker dan OrbStack:** hentikan container, hapus container, image, volume, dan build cache yang Anda pilih, atau bersihkan semua yang tidak dipakai sekaligus.
+- **Server lokal:** server dev dan database yang sedang jalan (Next.js, Vite, Laravel, Go, dan lainnya), lengkap dengan port, proyek, CPU, dan RAM. Centang yang mau dihentikan.
 - **Aplikasi:** cari yang jarang dibuka, lalu hapus beserta file sisanya.
 - **Update:** Homebrew, aplikasi dari DMG, aplikasi dengan pembaru sendiri, dan App Store dalam satu daftar.
 - **Folder terbesar:** ke mana ruang disk Anda habis, dan bisa langsung dibuka di Finder.
@@ -43,6 +44,7 @@ Langkah 2 sampai 4 cukup sekali. Panduan bergambar: [www.ahmadrio.my.id/install-
 - **Mode coba**, sakelar di kanan atas, menunjukkan apa yang akan terjadi tanpa menghapus apa pun.
 - Tidak pernah disentuh: Desktop, Documents, Downloads, Pictures, Music, Movies, proyek Anda, `~/.ssh`, dan Keychain.
 - Aplikasi yang dihapus beserta file sisanya masuk ke **Trash**, jadi bisa dikembalikan.
+- **Server lokal** hanya menampilkan server milik Anda yang dikenali, tidak pernah macOS, aplikasi, atau Docker itu sendiri. Tepat sebelum menghentikan, aplikasi memastikan servernya masih sama. Server diminta berhenti; pemaksaan hanya terjadi kalau Anda memilihnya.
 
 Setiap cache punya jenis:
 
@@ -71,7 +73,7 @@ macOS memintanya saat sebuah fitur membutuhkannya.
 
 | Pintasan | Aksi |
 |---|---|
-| ⌘1 sampai ⌘8 | Pindah layar |
+| ⌘1 sampai ⌘9 | Pindah layar |
 | ⌘R | Memindai ulang layar yang terbuka |
 | ⌘, | Pengaturan: bahasa, pembaruan, notifikasi |
 

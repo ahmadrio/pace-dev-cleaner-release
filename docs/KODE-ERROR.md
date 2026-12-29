@@ -12,6 +12,9 @@ Data tidak ada, bentrok, atau statusnya tidak sesuai.
 | :- | :- | :- | :- |
 | **PDC-3001**<br>`APLIKASI_MASIH_BERJALAN` | Aplikasinya masih berjalan. | Aplikasi yang mau dihapus atau diupdate belum tertutup, misalnya karena menunggu pekerjaan disimpan. | Simpan pekerjaan di aplikasi itu, tutup, lalu ulangi. |
 | **PDC-3002**<br>`ITEM_DITOLAK` | Item ini tidak boleh dihapus dari sini. | Mesin menolak path atau ID yang tidak ada di daftar hasil pemindaian, sudah berubah, atau di luar folder yang diizinkan. | Pindai ulang, lalu pilih lagi. |
+| **PDC-3003**<br>`SERVER_MASIH_JALAN` | Server masih jalan setelah diminta berhenti. | Server mengabaikan SIGTERM selama 5 detik, atau masih menyelesaikan pekerjaannya. | Tunggu sebentar lalu muat ulang, atau pilih Paksa hentikan. |
+| **PDC-3004**<br>`SERVER_SUDAH_BERUBAH` | Server sudah berhenti atau berubah sejak dipindai. | PID, waktu mulai, pemilik, atau port-nya tidak sama lagi dengan hasil pemindaian, jadi server itu dilewati. | Muat ulang layar Server lokal, lalu pilih lagi. |
+| **PDC-3005**<br>`SERVER_HIDUP_LAGI` | Port server masih dipakai setelah server dihentikan. | Server dinyalakan ulang oleh program lain (pm2, nodemon, brew services), atau ada proses anaknya yang tertinggal. | Hentikan dari program yang menyalakannya. Kalau yang tersisa proses lama, muat ulang lalu hentikan barisnya. |
 
 ## 4xxx · Layanan luar dan koneksi
 
@@ -38,6 +41,7 @@ Izin sistem, file, penyimpanan, atau perangkat keras.
 | **PDC-6004**<br>`PENYIMPANAN_PENUH` | Ruang penyimpanan tidak cukup. | Sisa ruang disk lebih kecil dari yang dibutuhkan. | Kosongkan sebagian ruang penyimpanan, lalu coba lagi. |
 | **PDC-6005**<br>`MESIN_TIDAK_DITEMUKAN` | Mesin PACE Dev Cleaner tidak ditemukan. | Berkas pace-dev-cleaner.command tidak ada di dalam aplikasi, biasanya karena aplikasinya tidak lengkap. | Unduh ulang PACE Dev Cleaner, lalu buka lagi. |
 | **PDC-6006**<br>`LANGKAH_GAGAL` | Ada langkah yang gagal. | Salah satu perintah (misalnya brew atau docker) berhenti dengan error. Alasannya ada di log di layar. | Baca detail di bawah pesan ini, lalu coba lagi. |
+| **PDC-6007**<br>`SERVER_TIDAK_TERBACA` | Port yang terbuka tidak bisa dibaca. | Perintah lsof atau ps bawaan macOS gagal, atau script dijalankan sebagai root (sudo). | Muat ulang layar Server lokal. Dari Terminal, jalankan script tanpa sudo. |
 
 ## 7xxx · Pembaruan aplikasi
 

@@ -12,7 +12,8 @@ PACE Dev Cleaner frees up disk space on a developer's Mac: package manager cache
 
 - **Overview:** how full the disk is, one button that scans the quick things, and what you have freed so far.
 - **Caches:** npm, Yarn, pnpm, Bun, Composer, pip, Go, Homebrew, CocoaPods, Gradle, Maven, Flutter, NuGet, Xcode, iOS Simulator, app caches, logs and the Trash.
-- **Docker and OrbStack:** pick the containers, images, volumes and build cache to remove, or clean everything unused at once.
+- **Docker and OrbStack:** stop containers, remove the containers, images, volumes and build cache you pick, or clean everything unused at once.
+- **Local servers:** the dev servers and databases that are running (Next.js, Vite, Laravel, Go and more), with their port, project, CPU and RAM. Tick the ones to stop.
 - **Apps:** find the ones you rarely open, and uninstall an app together with its leftover files.
 - **Updates:** Homebrew, apps from a DMG, apps with their own updater, and the App Store, in one list.
 - **Largest folders:** where the space went, one click away from Finder.
@@ -43,6 +44,7 @@ You only do steps 2 to 4 once. A guide with screenshots, in Indonesian: [www.ahm
 - **Dry run**, the switch at the top right, shows what would happen without deleting anything.
 - Never touched: Desktop, Documents, Downloads, Pictures, Music, Movies, your projects, `~/.ssh` and Keychains.
 - Uninstalled apps and their leftovers go to the **Trash**, so you can put them back.
+- **Local servers** only lists your own servers that it recognises, never macOS, apps or Docker itself. Right before it stops one, it checks that it is still the same server. A server is asked to stop; it is only forced if you choose that.
 
 Every cache has a kind:
 
@@ -71,7 +73,7 @@ macOS asks for these when a feature needs one.
 
 | Shortcut | Action |
 |---|---|
-| ⌘1 to ⌘8 | Switch screens |
+| ⌘1 to ⌘9 | Switch screens |
 | ⌘R | Scan the current screen again |
 | ⌘, | Settings: language, updates, notifications |
 
