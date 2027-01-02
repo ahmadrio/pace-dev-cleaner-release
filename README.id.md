@@ -18,7 +18,7 @@ PACE Dev Cleaner mengosongkan ruang disk di Mac milik developer: cache package m
 - **Update:** Homebrew, aplikasi dari DMG, aplikasi dengan pembaru sendiri, dan App Store dalam satu daftar.
 - **Folder terbesar:** ke mana ruang disk Anda habis, dan bisa langsung dibuka di Finder.
 - **RAM:** tekanan memori dan aplikasi yang paling berat, yang bisa Anda tutup.
-- **Cek malware:** tanda malware di skill AI, plugin, hook, server MCP, dan program yang jalan sendiri. Setiap temuan menyebut berkas, baris, dan alasannya dengan bahasa sederhana.
+- **Cek malware:** tanda malware di skill AI, plugin, hook, server MCP, aplikasi, ekstensi VS Code, Cursor, dan browser, skrip pemasangan npm dan pip, serta program yang jalan sendiri. Setiap temuan menyebut berkas, baris, dan alasannya dengan bahasa sederhana.
 
 | Bersihkan cache | Docker |
 |---|---|
@@ -46,7 +46,7 @@ Langkah 2 sampai 4 cukup sekali. Panduan bergambar: [www.ahmadrio.my.id/install-
 - Tidak pernah disentuh: Desktop, Documents, Downloads, Pictures, Music, Movies, proyek Anda, `~/.ssh`, dan Keychain.
 - Aplikasi yang dihapus beserta file sisanya masuk ke **Trash**, jadi bisa dikembalikan.
 - **Server lokal** hanya menampilkan server milik Anda yang dikenali, tidak pernah macOS, aplikasi, atau Docker itu sendiri. Tepat sebelum menghentikan, aplikasi memastikan servernya masih sama. Server diminta berhenti; pemaksaan hanya terjadi kalau Anda memilihnya.
-- **Cek malware** hanya membaca dan tidak menjalankan apa pun yang ditemukannya. Skill atau LaunchAgent masuk ke Trash hanya kalau Anda memilihnya, dan bisa dikembalikan dengan satu tombol. Plugin dan skill yang dikelola alat lain tidak disentuh; Anda mendapat perintah resmi untuk mencopotnya.
+- **Cek malware** hanya membaca dan tidak menjalankan apa pun yang ditemukannya. Skill atau LaunchAgent masuk ke Trash hanya kalau Anda memilihnya, dan bisa dikembalikan dengan satu tombol. Plugin dan skill yang dikelola alat lain tidak disentuh; Anda mendapat perintah resmi untuk mencopotnya. Untuk mengenali aplikasi buatan Anda sendiri, sertifikat di Keychain dibaca, bukan kuncinya.
 
 Setiap cache punya jenis:
 

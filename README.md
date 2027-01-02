@@ -18,7 +18,7 @@ PACE Dev Cleaner frees up disk space on a developer's Mac: package manager cache
 - **Updates:** Homebrew, apps from a DMG, apps with their own updater, and the App Store, in one list.
 - **Largest folders:** where the space went, one click away from Finder.
 - **RAM:** the memory pressure, and the heaviest apps, which you can quit.
-- **Malware check:** signs of malware in AI skills, plugins, hooks and MCP servers, and in what starts by itself. Each finding gives the file, the line and the reason in plain words.
+- **Malware check:** signs of malware in AI skills, plugins, hooks and MCP servers, in apps, in VS Code, Cursor and browser extensions, in npm and pip install scripts, and in what starts by itself. Each finding gives the file, the line and the reason in plain words.
 
 | Clean caches | Docker |
 |---|---|
@@ -46,7 +46,7 @@ You only do steps 2 to 4 once. A guide with screenshots, in Indonesian: [www.ahm
 - Never touched: Desktop, Documents, Downloads, Pictures, Music, Movies, your projects, `~/.ssh` and Keychains.
 - Uninstalled apps and their leftovers go to the **Trash**, so you can put them back.
 - **Local servers** only lists your own servers that it recognises, never macOS, apps or Docker itself. Right before it stops one, it checks that it is still the same server. A server is asked to stop; it is only forced if you choose that.
-- **Malware check** only reads: it runs nothing it finds. A skill or LaunchAgent goes to the Trash only when you choose that, and one button puts it back. Plugins and skills that another tool manages are left alone; you get that tool's own command to remove them.
+- **Malware check** only reads: it runs nothing it finds. A skill or LaunchAgent goes to the Trash only when you choose that, and one button puts it back. Plugins and skills that another tool manages are left alone; you get that tool's own command to remove them. To recognise the apps you built yourself, it reads the certificates in your Keychain, not the keys.
 
 Every cache has a kind:
 
