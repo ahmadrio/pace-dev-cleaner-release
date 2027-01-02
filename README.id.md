@@ -18,6 +18,7 @@ PACE Dev Cleaner mengosongkan ruang disk di Mac milik developer: cache package m
 - **Update:** Homebrew, aplikasi dari DMG, aplikasi dengan pembaru sendiri, dan App Store dalam satu daftar.
 - **Folder terbesar:** ke mana ruang disk Anda habis, dan bisa langsung dibuka di Finder.
 - **RAM:** tekanan memori dan aplikasi yang paling berat, yang bisa Anda tutup.
+- **Cek malware:** tanda malware di skill AI, plugin, hook, server MCP, dan program yang jalan sendiri. Setiap temuan menyebut berkas, baris, dan alasannya dengan bahasa sederhana.
 
 | Bersihkan cache | Docker |
 |---|---|
@@ -45,6 +46,7 @@ Langkah 2 sampai 4 cukup sekali. Panduan bergambar: [www.ahmadrio.my.id/install-
 - Tidak pernah disentuh: Desktop, Documents, Downloads, Pictures, Music, Movies, proyek Anda, `~/.ssh`, dan Keychain.
 - Aplikasi yang dihapus beserta file sisanya masuk ke **Trash**, jadi bisa dikembalikan.
 - **Server lokal** hanya menampilkan server milik Anda yang dikenali, tidak pernah macOS, aplikasi, atau Docker itu sendiri. Tepat sebelum menghentikan, aplikasi memastikan servernya masih sama. Server diminta berhenti; pemaksaan hanya terjadi kalau Anda memilihnya.
+- **Cek malware** hanya membaca dan tidak menjalankan apa pun yang ditemukannya. Skill atau LaunchAgent masuk ke Trash hanya kalau Anda memilihnya, dan bisa dikembalikan dengan satu tombol. Plugin dan skill yang dikelola alat lain tidak disentuh; Anda mendapat perintah resmi untuk mencopotnya.
 
 Setiap cache punya jenis:
 
@@ -58,13 +60,15 @@ Kalau Anda melepas centang sebuah cache aman, pemindaian berikutnya tidak mencen
 
 **Volume Docker** bisa berisi database. Volume hanya dihapus kalau Anda memilihnya, atau memilih *Hapus semua yang tak dipakai* atau reset, dan mengetik sebuah kata untuk konfirmasi.
 
+**Cek malware bukan antivirus.** Yang dikenali adalah tanda yang sudah dilaporkan peneliti, misalnya unduhan yang langsung dijalankan, perintah yang disamarkan, tulisan yang hanya terbaca AI, atau program yang memakai nama Apple. Kode yang baru diunduh belakangan, perintah jahat dengan kalimat biasa, dan isi program yang sudah dikompilasi tidak terlihat. "Tidak ada tanda yang dikenali" tidak berarti Mac Anda aman.
+
 ## Izin
 
 macOS memintanya saat sebuah fitur membutuhkannya.
 
 | Izin | Untuk apa |
 |---|---|
-| Kontrol Finder (Otomatisasi) | Memindahkan aplikasi dan file sisanya ke Trash, dan mengosongkan Trash |
+| Kontrol Finder (Otomatisasi) | Memindahkan aplikasi, file sisanya, dan skill ke Trash, serta mengosongkan Trash |
 | Akses Disk Penuh (opsional) | Mengukur data aplikasi sandbox di *Folder terbesar*, dan ukuran Trash |
 | Manajemen App | Mengganti aplikasi saat Anda mengupdatenya |
 | Notifikasi (opsional) | Memberi tahu saat proses lama selesai. Mati sampai Anda menyalakannya di Pengaturan |
@@ -73,7 +77,7 @@ macOS memintanya saat sebuah fitur membutuhkannya.
 
 | Pintasan | Aksi |
 |---|---|
-| ⌘1 sampai ⌘9 | Pindah layar |
+| ⌘1 sampai ⌘9, ⌘0 | Pindah layar |
 | ⌘R | Memindai ulang layar yang terbuka |
 | ⌘, | Pengaturan: bahasa, pembaruan, notifikasi |
 
@@ -84,6 +88,7 @@ PACE Dev Cleaner memeriksa versi baru saat dibuka dan sekali sehari setelahnya. 
 ## Privasi
 
 - PACE Dev Cleaner tidak mengirim data pemakaian. Riwayat pembersihan (tanggal, jenis, dan ukuran) hanya tersimpan di Mac Anda.
+- Cek malware bekerja di Mac Anda saja. Berkas, nama berkas, dan sidik jarinya tidak dikirim ke mana pun, dan kata sandi atau kunci di cuplikannya disamarkan.
 - Internet dipakai untuk memeriksa pembaruannya sendiri di GitHub, dan saat Anda mencari update aplikasi: Homebrew, alamat update milik aplikasi, dan App Store.
 
 ## Kalau ada masalah

@@ -18,6 +18,7 @@ PACE Dev Cleaner frees up disk space on a developer's Mac: package manager cache
 - **Updates:** Homebrew, apps from a DMG, apps with their own updater, and the App Store, in one list.
 - **Largest folders:** where the space went, one click away from Finder.
 - **RAM:** the memory pressure, and the heaviest apps, which you can quit.
+- **Malware check:** signs of malware in AI skills, plugins, hooks and MCP servers, and in what starts by itself. Each finding gives the file, the line and the reason in plain words.
 
 | Clean caches | Docker |
 |---|---|
@@ -45,6 +46,7 @@ You only do steps 2 to 4 once. A guide with screenshots, in Indonesian: [www.ahm
 - Never touched: Desktop, Documents, Downloads, Pictures, Music, Movies, your projects, `~/.ssh` and Keychains.
 - Uninstalled apps and their leftovers go to the **Trash**, so you can put them back.
 - **Local servers** only lists your own servers that it recognises, never macOS, apps or Docker itself. Right before it stops one, it checks that it is still the same server. A server is asked to stop; it is only forced if you choose that.
+- **Malware check** only reads: it runs nothing it finds. A skill or LaunchAgent goes to the Trash only when you choose that, and one button puts it back. Plugins and skills that another tool manages are left alone; you get that tool's own command to remove them.
 
 Every cache has a kind:
 
@@ -58,13 +60,15 @@ Untick a safe cache and it stays unticked in later scans. The folder button besi
 
 **Docker volumes** can hold databases. They are only removed when you pick them, or choose *Remove everything unused* or a reset, and you type a word to confirm.
 
+**The malware check is not an antivirus.** It knows published signs, such as a download that runs right away, a disguised command, text only an AI can read, or a program that borrows Apple's name. It can't see code that is downloaded later, harmful orders in ordinary sentences, or what is inside compiled programs. "No known signs" doesn't mean that a Mac is safe.
+
 ## Permissions
 
 macOS asks for these when a feature needs one.
 
 | Permission | What for |
 |---|---|
-| Finder control (Automation) | Moving apps and leftover files to the Trash, and emptying it |
+| Finder control (Automation) | Moving apps, leftover files and skills to the Trash, and emptying it |
 | Full Disk Access (optional) | Measuring sandboxed apps' data in *Largest folders*, and the Trash |
 | App Management | Replacing apps when you update them |
 | Notifications (optional) | Telling you when something long has finished. Off until you turn it on in Settings |
@@ -73,7 +77,7 @@ macOS asks for these when a feature needs one.
 
 | Shortcut | Action |
 |---|---|
-| ⌘1 to ⌘9 | Switch screens |
+| ⌘1 to ⌘9, ⌘0 | Switch screens |
 | ⌘R | Scan the current screen again |
 | ⌘, | Settings: language, updates, notifications |
 
@@ -84,6 +88,7 @@ PACE Dev Cleaner checks for a new version when it opens and once a day after tha
 ## Privacy
 
 - PACE Dev Cleaner sends no usage data. The cleaning history (a date, a kind and a size) stays on your Mac.
+- The malware check works on your Mac alone. No files, names or fingerprints are sent anywhere, and what it shows has passwords and keys masked.
 - It goes online to check for its own updates on GitHub, and when you check your apps for updates: Homebrew, the apps' own update feeds and the App Store.
 
 ## If something goes wrong

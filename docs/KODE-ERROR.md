@@ -15,6 +15,7 @@ Data tidak ada, bentrok, atau statusnya tidak sesuai.
 | **PDC-3003**<br>`SERVER_MASIH_JALAN` | Server masih jalan setelah diminta berhenti. | Server mengabaikan SIGTERM selama 5 detik, atau masih menyelesaikan pekerjaannya. | Tunggu sebentar lalu muat ulang, atau pilih Paksa hentikan. |
 | **PDC-3004**<br>`SERVER_SUDAH_BERUBAH` | Server sudah berhenti atau berubah sejak dipindai. | PID, waktu mulai, pemilik, atau port-nya tidak sama lagi dengan hasil pemindaian, jadi server itu dilewati. | Muat ulang layar Server lokal, lalu pilih lagi. |
 | **PDC-3005**<br>`SERVER_HIDUP_LAGI` | Port server masih dipakai setelah server dihentikan. | Server dinyalakan ulang oleh program lain (pm2, nodemon, brew services), atau ada proses anaknya yang tertinggal. | Hentikan dari program yang menyalakannya. Kalau yang tersisa proses lama, muat ulang lalu hentikan barisnya. |
+| **PDC-3006**<br>`TEMUAN_SUDAH_BERUBAH` | Yang mau dipindahkan sudah tidak ada di tempatnya. | Skill atau LaunchAgent di layar Cek malware dihapus atau dipindahkan program lain setelah dipindai, jadi tidak ada yang dipindahkan. | Pindai ulang layar Cek malware, lalu pilih lagi. |
 
 ## 4xxx · Layanan luar dan koneksi
 
@@ -42,6 +43,8 @@ Izin sistem, file, penyimpanan, atau perangkat keras.
 | **PDC-6005**<br>`MESIN_TIDAK_DITEMUKAN` | Mesin PACE Dev Cleaner tidak ditemukan. | Berkas pace-dev-cleaner.command tidak ada di dalam aplikasi, biasanya karena aplikasinya tidak lengkap. | Unduh ulang PACE Dev Cleaner, lalu buka lagi. |
 | **PDC-6006**<br>`LANGKAH_GAGAL` | Ada langkah yang gagal. | Salah satu perintah (misalnya brew atau docker) berhenti dengan error. Alasannya ada di log di layar. | Baca detail di bawah pesan ini, lalu coba lagi. |
 | **PDC-6007**<br>`SERVER_TIDAK_TERBACA` | Port yang terbuka tidak bisa dibaca. | Perintah lsof atau ps bawaan macOS gagal, atau script dijalankan sebagai root (sudo). | Muat ulang layar Server lokal. Dari Terminal, jalankan script tanpa sudo. |
+| **PDC-6008**<br>`TIDAK_BISA_DIKEMBALIKAN` | Tidak bisa dikembalikan dari Trash. | Sudah ada berkas baru di tempat asalnya, Trash sudah dikosongkan, atau Finder gagal memindahkannya. | Buka Trash di Finder, klik kanan berkasnya, lalu pilih Put Back (Kembalikan). |
+| **PDC-6009**<br>`CEK_MALWARE_GAGAL` | Folder rumah tidak bisa dibaca. | Pemindaian Cek malware tidak bisa membaca folder rumah pengguna, jadi tidak ada yang diperiksa. | Mulai ulang Mac, lalu pindai lagi. |
 
 ## 7xxx · Pembaruan aplikasi
 
