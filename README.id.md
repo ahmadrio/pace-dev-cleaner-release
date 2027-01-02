@@ -64,7 +64,7 @@ Kalau Anda melepas centang sebuah cache aman, pemindaian berikutnya tidak mencen
 
 ## Izin
 
-macOS memintanya saat sebuah fitur membutuhkannya.
+macOS memintanya saat sebuah fitur membutuhkannya. Akses Disk Penuh harus Anda nyalakan sendiri; statusnya ada di halaman sambutan dan di **Bantuan (Help) › Periksa Izin**.
 
 | Izin | Untuk apa |
 |---|---|
@@ -80,6 +80,8 @@ macOS memintanya saat sebuah fitur membutuhkannya.
 | ⌘1 sampai ⌘9, ⌘0 | Pindah layar |
 | ⌘R | Memindai ulang layar yang terbuka |
 | ⌘, | Pengaturan: bahasa, pembaruan, notifikasi |
+
+Menu **Bantuan (Help)** menampilkan daftar pintasan lengkap dan tour singkat tombol utamanya.
 
 ## Pembaruan
 

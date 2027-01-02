@@ -64,7 +64,7 @@ Untick a safe cache and it stays unticked in later scans. The folder button besi
 
 ## Permissions
 
-macOS asks for these when a feature needs one.
+macOS asks for these when a feature needs one. Full Disk Access is yours to turn on; the welcome and **Help › Check Permissions** show whether it is.
 
 | Permission | What for |
 |---|---|
@@ -80,6 +80,8 @@ macOS asks for these when a feature needs one.
 | ⌘1 to ⌘9, ⌘0 | Switch screens |
 | ⌘R | Scan the current screen again |
 | ⌘, | Settings: language, updates, notifications |
+
+The **Help** menu has the full list of shortcuts and a short tour of the main buttons.
 
 ## Updates
 
